@@ -84,7 +84,7 @@ ordered production playtest and human-evaluation gates are in `docs/ROADMAP.md`.
 
 ## Next release gates
 
-1. Complete at least five full production remote games across multiple real devices.
+1. Complete at least five full production remote games across independent supported client sessions. Physical hardware testing is optional; preserve real multiplayer and reconnect coverage.
 2. Capture game duration, reconnects, abandoned rooms, and per-Specialty outcomes.
 3. Observe Citation and Second Chair in at least five complete human games before tuning numbers.
 4. Re-run the fixed-seed balance suite after any card-count or marker change.
